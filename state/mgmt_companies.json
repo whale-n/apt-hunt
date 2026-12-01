@@ -78,8 +78,8 @@
    "524 Metropolitan Avenue",
    "374 Metropolitan Avenue",
    "378 Metropolitan Avenue",
-   "390 Metropolitan Avenue",
    "394 Metropolitan Avenue",
+   "390 Metropolitan Avenue",
    "156 Wythe Avenue",
    "257 South 2 Street",
    "196 South 1 Street"
@@ -184,11 +184,11 @@
   "buildings": 11,
   "units": 181,
   "addresses": [
-   "202 South 1 Street",
    "198 South 1 Street",
-   "204 South 1 Street",
-   "208 South 1 Street",
+   "202 South 1 Street",
    "226 South 1 Street",
+   "208 South 1 Street",
+   "204 South 1 Street",
    "234 South 1 Street",
    "230 South 1 Street",
    "231 South 2 Street",
@@ -399,8 +399,8 @@
   "buildings": 3,
   "units": 96,
   "addresses": [
-   "730 Lorimer Street",
    "728 Lorimer Street",
+   "730 Lorimer Street",
    "195 Berry Street"
   ],
   "name": "Plaza Management",
@@ -545,8 +545,8 @@
   "addresses": [
    "150 North 5 Street",
    "215 North 11 Street",
-   "221 North 11 Street",
    "217 North 11 Street",
+   "221 North 11 Street",
    "223 North 11 Street",
    "2 Roebling Street"
   ],
@@ -1457,8 +1457,8 @@
   "addresses": [
    "154 North 9 Street",
    "191 Grand Street",
-   "232 North 12 Street",
    "234 North 12 Street",
+   "232 North 12 Street",
    "236 North 12 Street"
   ],
   "name": "Ankor Management",
@@ -1564,8 +1564,8 @@
   "buildings": 2,
   "units": 15,
   "addresses": [
-   "237 South 1 Street",
-   "40 Marcy Avenue"
+   "40 Marcy Avenue",
+   "237 South 1 Street"
   ],
   "name": "Ebd Management Services, Llc",
   "mgmt_address": "101 South Oxford St. Brooklyn Ny 11217"
@@ -2242,19 +2242,19 @@
   "buildings": 1,
   "units": 8,
   "addresses": [
-   "118 North 8 Street"
+   "77 Berry Street"
   ],
-  "name": "Christian Lavery",
-  "mgmt_address": "118 North 8Th Street Brooklyn Ny 11249"
+  "name": "Berry Estates Llc",
+  "mgmt_address": "125 Borinquen Place Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
   "units": 8,
   "addresses": [
-   "77 Berry Street"
+   "118 North 8 Street"
   ],
-  "name": "Berry Estates Llc",
-  "mgmt_address": "125 Borinquen Place Brooklyn Ny 11211"
+  "name": "Christian Lavery",
+  "mgmt_address": "118 North 8Th Street Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
@@ -2296,6 +2296,15 @@
   "buildings": 1,
   "units": 8,
   "addresses": [
+   "115 Bedford Avenue"
+  ],
+  "name": "Jozef Rybkiewicz",
+  "mgmt_address": "115 Bedford Ave Brooklyn Ny 11211"
+ },
+ {
+  "buildings": 1,
+  "units": 8,
+  "addresses": [
    "262 North 6 Street"
   ],
   "name": "Jth N 6Th Llc",
@@ -2314,28 +2323,10 @@
   "buildings": 1,
   "units": 8,
   "addresses": [
-   "115 Bedford Avenue"
-  ],
-  "name": "Jozef Rybkiewicz",
-  "mgmt_address": "115 Bedford Ave Brooklyn Ny 11211"
- },
- {
-  "buildings": 1,
-  "units": 8,
-  "addresses": [
    "107 North 4 Street"
   ],
   "name": "Metro Mgmt Development",
   "mgmt_address": "107 North 4Th St Brooklyn Ny 11249"
- },
- {
-  "buildings": 1,
-  "units": 8,
-  "addresses": [
-   "110 North 7 Street"
-  ],
-  "name": "Kamil Grzybowski",
-  "mgmt_address": "5937 Madison Street Ridgewood Ny 11385"
  },
  {
   "buildings": 1,
@@ -2354,6 +2345,15 @@
   ],
   "name": "110N8 Llc",
   "mgmt_address": "110 North 8Th Street Brooklyn Ny 11249"
+ },
+ {
+  "buildings": 1,
+  "units": 8,
+  "addresses": [
+   "110 North 7 Street"
+  ],
+  "name": "Kamil Grzybowski",
+  "mgmt_address": "5937 Madison Street Ridgewood Ny 11385"
  },
  {
   "buildings": 1,
@@ -2413,19 +2413,19 @@
   "buildings": 1,
   "units": 8,
   "addresses": [
-   "21 Hope Street"
+   "98 Bedford Avenue"
   ],
-  "name": "Edward Foglia",
-  "mgmt_address": "129 Overlook Dr Mastic Ny 11950"
+  "name": "98 Bedford Llc",
+  "mgmt_address": "98 Bedford Avenue Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
   "units": 8,
   "addresses": [
-   "98 Bedford Avenue"
+   "21 Hope Street"
   ],
-  "name": "98 Bedford Llc",
-  "mgmt_address": "98 Bedford Avenue Brooklyn Ny 11249"
+  "name": "Edward Foglia",
+  "mgmt_address": "129 Overlook Dr Mastic Ny 11950"
  },
  {
   "buildings": 1,
@@ -2458,19 +2458,19 @@
   "buildings": 1,
   "units": 8,
   "addresses": [
-   "9 Richardson Street"
+   "265 Bedford Avenue"
   ],
-  "name": "9 Richardson St Llc",
-  "mgmt_address": "19 Stuyvesant Oval New York Ny 10009"
+  "name": "D & J Herms Realty, Inc.",
+  "mgmt_address": "263 Bedford Avenue Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
   "units": 8,
   "addresses": [
-   "265 Bedford Avenue"
+   "9 Richardson Street"
   ],
-  "name": "D & J Herms Realty, Inc.",
-  "mgmt_address": "263 Bedford Avenue Brooklyn Ny 11211"
+  "name": "9 Richardson St Llc",
+  "mgmt_address": "19 Stuyvesant Oval New York Ny 10009"
  },
  {
   "buildings": 1,
@@ -3192,19 +3192,19 @@
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "26 Richardson Street"
+   "152 Bedford Avenue"
   ],
-  "name": "Phillip Miller",
-  "mgmt_address": "94 Walworth St Brooklyn Ny 11205"
+  "name": "152 Bedford Ave., L.L.C.",
+  "mgmt_address": "61-43 Springfield Blvd Oakland Gardens Ny 11364"
  },
  {
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "152 Bedford Avenue"
+   "26 Richardson Street"
   ],
-  "name": "152 Bedford Ave., L.L.C.",
-  "mgmt_address": "61-43 Springfield Blvd Oakland Gardens Ny 11364"
+  "name": "Phillip Miller",
+  "mgmt_address": "94 Walworth St Brooklyn Ny 11205"
  },
  {
   "buildings": 1,
@@ -3292,19 +3292,19 @@
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "42 Jackson Street"
+   "96 Berry Street"
   ],
-  "name": "Nathan Nathan",
-  "mgmt_address": "10 Golf Club Rd Saint James Ny 11780"
+  "name": "96 Berry Street Llc",
+  "mgmt_address": "96 Berry Street Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "96 Berry Street"
+   "42 Jackson Street"
   ],
-  "name": "96 Berry Street Llc",
-  "mgmt_address": "96 Berry Street Brooklyn Ny 11249"
+  "name": "Nathan Nathan",
+  "mgmt_address": "10 Golf Club Rd Saint James Ny 11780"
  },
  {
   "buildings": 1,
@@ -3328,19 +3328,19 @@
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "706 Lorimer Street"
+   "448 Union Avenue"
   ],
-  "name": "Richlor Apartments, Llc",
-  "mgmt_address": "305 809 22Nd Street Union City Nj 7087"
+  "name": "Abdulalah Mozeb",
+  "mgmt_address": "723 Grand Street Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "448 Union Avenue"
+   "706 Lorimer Street"
   ],
-  "name": "Abdulalah Mozeb",
-  "mgmt_address": "723 Grand Street Brooklyn Ny 11211"
+  "name": "Richlor Apartments, Llc",
+  "mgmt_address": "305 809 22Nd Street Union City Nj 7087"
  },
  {
   "buildings": 1,
@@ -3364,15 +3364,6 @@
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "726 Lorimer Street"
-  ],
-  "name": "Frank Smith",
-  "mgmt_address": "726 Lorimer St Brooklyn Ny 11211"
- },
- {
-  "buildings": 1,
-  "units": 6,
-  "addresses": [
    "724 Lorimer Street"
   ],
   "name": "Peter Fragliossi",
@@ -3382,10 +3373,10 @@
   "buildings": 1,
   "units": 6,
   "addresses": [
-   "684 Lorimer Street"
+   "726 Lorimer Street"
   ],
-  "name": "Artur Shalamov",
-  "mgmt_address": "684 Lorimer St Brooklyn Ny 11211"
+  "name": "Frank Smith",
+  "mgmt_address": "726 Lorimer St Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -3395,6 +3386,15 @@
   ],
   "name": "82 Berry Llc",
   "mgmt_address": "82 Berry St Brooklyn Ny 11249"
+ },
+ {
+  "buildings": 1,
+  "units": 6,
+  "addresses": [
+   "684 Lorimer Street"
+  ],
+  "name": "Artur Shalamov",
+  "mgmt_address": "684 Lorimer St Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -3699,19 +3699,19 @@
   "buildings": 1,
   "units": 5,
   "addresses": [
-   "112 North 7 Street"
+   "111 North 8 Street"
   ],
-  "name": "112 North 7Th Llc",
-  "mgmt_address": "694 Metropolitan Avenue Brooklyn Ny 11211"
+  "name": "Stephanie Thayer",
+  "mgmt_address": "111 North 8 St Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
   "units": 5,
   "addresses": [
-   "111 North 8 Street"
+   "112 North 7 Street"
   ],
-  "name": "Stephanie Thayer",
-  "mgmt_address": "111 North 8 St Brooklyn Ny 11249"
+  "name": "112 North 7Th Llc",
+  "mgmt_address": "694 Metropolitan Avenue Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -3807,19 +3807,19 @@
   "buildings": 1,
   "units": 5,
   "addresses": [
-   "718 Lorimer Street"
+   "631 Lorimer Street"
   ],
-  "name": "Horizon Real Estate Partners Corp",
-  "mgmt_address": "200 East 82Nd Street New York Ny 10028"
+  "name": "Michael Fortunato",
+  "mgmt_address": "289 Manhattan Ave Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
   "units": 5,
   "addresses": [
-   "631 Lorimer Street"
+   "718 Lorimer Street"
   ],
-  "name": "Michael Fortunato",
-  "mgmt_address": "289 Manhattan Ave Brooklyn Ny 11211"
+  "name": "Horizon Real Estate Partners Corp",
+  "mgmt_address": "200 East 82Nd Street New York Ny 10028"
  },
  {
   "buildings": 1,
@@ -3987,19 +3987,19 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "210 North 8 Street"
+   "168 North 6 Street"
   ],
-  "name": "Peleg Neev",
-  "mgmt_address": "119 North 1St Brooklyn Ny 11249"
+  "name": "168 North 6Th Street Associates Llc",
+  "mgmt_address": "66 63 N 3Rd St Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "168 North 6 Street"
+   "210 North 8 Street"
   ],
-  "name": "168 North 6Th Street Associates Llc",
-  "mgmt_address": "66 63 N 3Rd St Brooklyn Ny 11249"
+  "name": "Peleg Neev",
+  "mgmt_address": "119 North 1St Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
@@ -4176,10 +4176,10 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "48 Marcy Avenue"
+   "136 North 8 Street"
   ],
-  "name": "Canaj Management Llc",
-  "mgmt_address": "7220 Forest Ave Ridgewood Ny 11385"
+  "name": "Sl Development Group",
+  "mgmt_address": "120 East 23Rd Street New York Ny 10010"
  },
  {
   "buildings": 1,
@@ -4194,19 +4194,10 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "136 North 8 Street"
+   "48 Marcy Avenue"
   ],
-  "name": "Sl Development Group",
-  "mgmt_address": "120 East 23Rd Street New York Ny 10010"
- },
- {
-  "buildings": 1,
-  "units": 4,
-  "addresses": [
-   "139 South 1 Street"
-  ],
-  "name": "139 Grand Realty Llc",
-  "mgmt_address": "39-25 61 St Woodside Ny 11377"
+  "name": "Canaj Management Llc",
+  "mgmt_address": "7220 Forest Ave Ridgewood Ny 11385"
  },
  {
   "buildings": 1,
@@ -4216,6 +4207,15 @@
   ],
   "name": "55 Withers Llc",
   "mgmt_address": "6 E 45Th Street New York Ny 10017"
+ },
+ {
+  "buildings": 1,
+  "units": 4,
+  "addresses": [
+   "139 South 1 Street"
+  ],
+  "name": "139 Grand Realty Llc",
+  "mgmt_address": "39-25 61 St Woodside Ny 11377"
  },
  {
   "buildings": 1,
@@ -4284,15 +4284,6 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "123 South 2 Street"
-  ],
-  "name": "Bruce Ellison",
-  "mgmt_address": "136 Grand Street Brooklyn Ny 11249"
- },
- {
-  "buildings": 1,
-  "units": 4,
-  "addresses": [
    "746 Driggs Avenue"
   ],
   "name": "Kamgirsons & Company Inc",
@@ -4311,10 +4302,10 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "170 South 2 Street"
+   "123 South 2 Street"
   ],
-  "name": "Marcial Tarratsjr",
-  "mgmt_address": "51 Skyline Drive, Staten Island Ny 10304"
+  "name": "Bruce Ellison",
+  "mgmt_address": "136 Grand Street Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
@@ -4329,10 +4320,10 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "119 South 2 Street"
+   "170 South 2 Street"
   ],
-  "name": "119 Union Grand Realty Llc",
-  "mgmt_address": "39-25 61St St Woodside Ny 11377"
+  "name": "Marcial Tarratsjr",
+  "mgmt_address": "51 Skyline Drive, Staten Island Ny 10304"
  },
  {
   "buildings": 1,
@@ -4356,10 +4347,19 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "152 South 2 Street"
+   "119 South 2 Street"
   ],
-  "name": "Brooklynbase Llc.",
-  "mgmt_address": "1301 51 Street Brooklyn Ny 11219"
+  "name": "119 Union Grand Realty Llc",
+  "mgmt_address": "39-25 61St St Woodside Ny 11377"
+ },
+ {
+  "buildings": 1,
+  "units": 4,
+  "addresses": [
+   "236 South 2 Street"
+  ],
+  "name": "Richard Berman",
+  "mgmt_address": "189-10 Union Turnpike Flushing Ny 11366"
  },
  {
   "buildings": 1,
@@ -4374,10 +4374,10 @@
   "buildings": 1,
   "units": 4,
   "addresses": [
-   "236 South 2 Street"
+   "152 South 2 Street"
   ],
-  "name": "Richard Berman",
-  "mgmt_address": "189-10 Union Turnpike Flushing Ny 11366"
+  "name": "Brooklynbase Llc.",
+  "mgmt_address": "1301 51 Street Brooklyn Ny 11219"
  },
  {
   "buildings": 1,
@@ -4644,19 +4644,19 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "161 Bedford Avenue"
+   "230 North 7 Street"
   ],
-  "name": "Waldemar Kawalko",
-  "mgmt_address": "161 Bedford Ave Brooklyn Ny 11211"
+  "name": "Brant Louck",
+  "mgmt_address": "230 N7Th St Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "230 North 7 Street"
+   "161 Bedford Avenue"
   ],
-  "name": "Brant Louck",
-  "mgmt_address": "230 N7Th St Brooklyn Ny 11211"
+  "name": "Waldemar Kawalko",
+  "mgmt_address": "161 Bedford Ave Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -4680,19 +4680,19 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "157 North 5 Street"
+   "173 North 5 Street"
   ],
-  "name": "Chazz Realty Associates",
-  "mgmt_address": "157 North 5 Street Brooklyn Ny 11211"
+  "name": "Ukrainian Nat'L Home",
+  "mgmt_address": "173 N. 5Th St Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "173 North 5 Street"
+   "157 North 5 Street"
   ],
-  "name": "Ukrainian Nat'L Home",
-  "mgmt_address": "173 N. 5Th St Brooklyn Ny 11211"
+  "name": "Chazz Realty Associates",
+  "mgmt_address": "157 North 5 Street Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -4824,10 +4824,10 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "123 Roebling Street"
+   "121 North 4 Street"
   ],
-  "name": "Walter Velasquez",
-  "mgmt_address": "123 Roebling St New York Ny 11211"
+  "name": "Jose Baez",
+  "mgmt_address": "121 North 4 St Bk Ny 11211"
  },
  {
   "buildings": 1,
@@ -4842,19 +4842,10 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "121 North 4 Street"
+   "123 Roebling Street"
   ],
-  "name": "Jose Baez",
-  "mgmt_address": "121 North 4 St Bk Ny 11211"
- },
- {
-  "buildings": 1,
-  "units": 3,
-  "addresses": [
-   "234 North 5 Street"
-  ],
-  "name": "Theresa Grasso",
-  "mgmt_address": "234 North 5Th Street Brooklyn Ny 11211"
+  "name": "Walter Velasquez",
+  "mgmt_address": "123 Roebling St New York Ny 11211"
  },
  {
   "buildings": 1,
@@ -4864,6 +4855,15 @@
   ],
   "name": "Diana Muchmore",
   "mgmt_address": "232 N 5Th Street Brooklyn Ny 11211"
+ },
+ {
+  "buildings": 1,
+  "units": 3,
+  "addresses": [
+   "234 North 5 Street"
+  ],
+  "name": "Theresa Grasso",
+  "mgmt_address": "234 North 5Th Street Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -4887,10 +4887,10 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "15 Fillmore Place"
+   "271 North 6 Street"
   ],
-  "name": "Alyssa Chambers",
-  "mgmt_address": "15 Fillmore Pl Brooklyn Ny 11211"
+  "name": "Romuald Magda",
+  "mgmt_address": "776A Manhattan Avenue Brooklyn Ny 11222"
  },
  {
   "buildings": 1,
@@ -4905,10 +4905,10 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "271 North 6 Street"
+   "15 Fillmore Place"
   ],
-  "name": "Romuald Magda",
-  "mgmt_address": "776A Manhattan Avenue Brooklyn Ny 11222"
+  "name": "Alyssa Chambers",
+  "mgmt_address": "15 Fillmore Pl Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -4923,6 +4923,15 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
+   "181 Bedford Avenue"
+  ],
+  "name": "None",
+  "mgmt_address": "459 Pacific St Brooklyn Ny 11217"
+ },
+ {
+  "buildings": 1,
+  "units": 3,
+  "addresses": [
    "675 Driggs Avenue"
   ],
   "name": "Elizabeth Ramos",
@@ -4932,10 +4941,10 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "181 Bedford Avenue"
+   "427 Metropolitan Avenue"
   ],
-  "name": "None",
-  "mgmt_address": "459 Pacific St Brooklyn Ny 11217"
+  "name": "427 Metropolitan Avenue Llc",
+  "mgmt_address": "420 Madison Avenue New York Ny 10017"
  },
  {
   "buildings": 1,
@@ -4977,10 +4986,10 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "427 Metropolitan Avenue"
+   "163 Metropolitan Avenue"
   ],
-  "name": "427 Metropolitan Avenue Llc",
-  "mgmt_address": "420 Madison Avenue New York Ny 10017"
+  "name": "Gerrard Irving",
+  "mgmt_address": "163 Metropolitan Ave Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -4999,15 +5008,6 @@
   ],
   "name": "Aidee Vera",
   "mgmt_address": "5311 Metropolitan Ave Ridgewood Ny 11385"
- },
- {
-  "buildings": 1,
-  "units": 3,
-  "addresses": [
-   "163 Metropolitan Avenue"
-  ],
-  "name": "Gerrard Irving",
-  "mgmt_address": "163 Metropolitan Ave Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -5040,15 +5040,6 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "74 North 7 Street"
-  ],
-  "name": "Ashton Applewhite",
-  "mgmt_address": "74 N 7Th St Brooklyn Ny 11249"
- },
- {
-  "buildings": 1,
-  "units": 3,
-  "addresses": [
    "162 Metropolitan Avenue"
   ],
   "name": "Sim Lee",
@@ -5062,6 +5053,15 @@
   ],
   "name": "Bridge Rental Corp",
   "mgmt_address": "199 Bedford Ave Brooklyn Ny 11249-412"
+ },
+ {
+  "buildings": 1,
+  "units": 3,
+  "addresses": [
+   "74 North 7 Street"
+  ],
+  "name": "Ashton Applewhite",
+  "mgmt_address": "74 N 7Th St Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
@@ -5103,24 +5103,6 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "157 South 1 Street"
-  ],
-  "name": "Obed Cintron",
-  "mgmt_address": "157 South 1 Street Brooklyn Ny 11211"
- },
- {
-  "buildings": 1,
-  "units": 3,
-  "addresses": [
-   "159 South 1 Street"
-  ],
-  "name": "Carlos Rios",
-  "mgmt_address": "159 South 1St Street Brooklyn Ny 11211"
- },
- {
-  "buildings": 1,
-  "units": 3,
-  "addresses": [
    "138 North 6 Street"
   ],
   "name": "138 N 6Th St Llc",
@@ -5134,6 +5116,24 @@
   ],
   "name": "Paul Scarola",
   "mgmt_address": "354 Humboldt St Brooklyn Ny 11211"
+ },
+ {
+  "buildings": 1,
+  "units": 3,
+  "addresses": [
+   "157 South 1 Street"
+  ],
+  "name": "Obed Cintron",
+  "mgmt_address": "157 South 1 Street Brooklyn Ny 11211"
+ },
+ {
+  "buildings": 1,
+  "units": 3,
+  "addresses": [
+   "159 South 1 Street"
+  ],
+  "name": "Carlos Rios",
+  "mgmt_address": "159 South 1St Street Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -5157,15 +5157,6 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "304 Bedford Avenue"
-  ],
-  "name": "304 Bedford Avenue Brooklyn Llc",
-  "mgmt_address": "114 Java Street Brooklyn Ny 11222"
- },
- {
-  "buildings": 1,
-  "units": 3,
-  "addresses": [
    "136 Bedford Avenue"
   ],
   "name": "Andrew Guster",
@@ -5184,10 +5175,10 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "43 Richardson Street"
+   "304 Bedford Avenue"
   ],
-  "name": "Maria Rodriguez",
-  "mgmt_address": "43 Richardson Brooklyn Ny 11211"
+  "name": "304 Bedford Avenue Brooklyn Llc",
+  "mgmt_address": "114 Java Street Brooklyn Ny 11222"
  },
  {
   "buildings": 1,
@@ -5197,6 +5188,15 @@
   ],
   "name": "Carl Barc",
   "mgmt_address": "9 Conselyea St Brooklyn Ny 11211"
+ },
+ {
+  "buildings": 1,
+  "units": 3,
+  "addresses": [
+   "43 Richardson Street"
+  ],
+  "name": "Maria Rodriguez",
+  "mgmt_address": "43 Richardson Brooklyn Ny 11211"
  },
  {
   "buildings": 1,
@@ -5229,19 +5229,19 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "265 Berry Street"
+   "252 South 1 Street"
   ],
-  "name": "Raphael Laski",
-  "mgmt_address": "265 Berry Street Brooklyn Ny 11249"
+  "name": "Abel Park",
+  "mgmt_address": "131 Driggs Brooklyn Ny 11222"
  },
  {
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "252 South 1 Street"
+   "265 Berry Street"
   ],
-  "name": "Abel Park",
-  "mgmt_address": "131 Driggs Brooklyn Ny 11222"
+  "name": "Raphael Laski",
+  "mgmt_address": "265 Berry Street Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
@@ -5274,15 +5274,6 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "129 South 2 Street"
-  ],
-  "name": "Frontgate Management",
-  "mgmt_address": "65 South 11 St Brooklyn Ny 11249"
- },
- {
-  "buildings": 1,
-  "units": 3,
-  "addresses": [
    "212 South 2 Street"
   ],
   "name": "212 South Second Street Llc",
@@ -5296,6 +5287,15 @@
   ],
   "name": "Patricia Chapman",
   "mgmt_address": "208 S 2Nd St Brooklyn Ny 11211"
+ },
+ {
+  "buildings": 1,
+  "units": 3,
+  "addresses": [
+   "129 South 2 Street"
+  ],
+  "name": "Frontgate Management",
+  "mgmt_address": "65 South 11 St Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
@@ -5337,19 +5337,19 @@
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "308 Bedford Avenue"
+   "462 Union Avenue"
   ],
-  "name": "308 Grand Realty Llc",
-  "mgmt_address": "39-25 61 St Woodside Ny 11377"
+  "name": "Marybeth Bloom",
+  "mgmt_address": "174 Bedford Avenue Brooklyn Ny 11249"
  },
  {
   "buildings": 1,
   "units": 3,
   "addresses": [
-   "462 Union Avenue"
+   "308 Bedford Avenue"
   ],
-  "name": "Marybeth Bloom",
-  "mgmt_address": "174 Bedford Avenue Brooklyn Ny 11249"
+  "name": "308 Grand Realty Llc",
+  "mgmt_address": "39-25 61 St Woodside Ny 11377"
  },
  {
   "buildings": 1,
